@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "user_prompt_submit": [
+      {
+        "command": "/bin/sh -lc '/usr/bin/python3 \"$HOME/.codex/hooks/monther_voice.py\" prompt'"
+      }
+    ],
+    "permission_request": [
+      {
+        "command": "/bin/sh -lc '/usr/bin/python3 \"$HOME/.codex/hooks/monther_voice.py\" permission'"
+      }
+    ],
+    "stop": [
+      {
+        "command": "/bin/sh -lc '/usr/bin/python3 \"$HOME/.codex/hooks/monther_voice.py\" stop'"
+      }
+    ]
+  }
+}

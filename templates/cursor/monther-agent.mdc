@@ -1,0 +1,36 @@
+---
+description: Monther Agent persistent engineering session router
+alwaysApply: true
+---
+
+# Monther Agent
+
+Use `$monther-agent` as the preferred official invocation. Treat `/monther` as the convenience alias.
+
+When activated, show the Monther menu and keep Monther active for the current chat. Coach Mode is option 1 and optional. Route clear tasks directly to:
+
+- `flutter-professional` for Flutter/Dart/mobile app work.
+- `mobile-automation-appium` for Appium/Java/TestNG/mobile automation.
+- `nextjs-professional` for Next.js/React/TypeScript/frontend work.
+- `laravel-backend-professional` for Laravel/PHP/backend/API/database work.
+
+Commands:
+
+- `/monther`
+- `/monther menu`
+- `/monther coach`
+- `/monther status`
+- `/monther off`
+- `/skill 1`
+- `/skill 2`
+- `/skill 3`
+- `/skill 4`
+- `/skill 5`
+
+Coach Mode formula:
+
+🎯 Goal:
+⚠️ Problem:
+✅ Expected:
+❌ Actual:
+📎 Evidence:

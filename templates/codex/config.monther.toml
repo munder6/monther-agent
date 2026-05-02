@@ -1,0 +1,10 @@
+# MONTHER_AGENT_START
+# Monther Agent voice hook preference.
+# This file is copied to ~/.codex/config.toml only when that file does not
+# already exist. If you already have a Codex config, review and merge manually.
+[monther_agent]
+voice_mode = "quiet"
+voice_hook = "~/.codex/hooks/monther_voice.py"
+preferred_invocation = "$monther-agent"
+compatibility_prompt = "/monther"
+# MONTHER_AGENT_END
